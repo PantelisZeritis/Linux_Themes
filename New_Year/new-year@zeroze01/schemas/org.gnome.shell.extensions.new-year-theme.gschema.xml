@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.new-year-theme" path="/org/gnome/shell/extensions/new-year-theme/">
+    <key name="active" type="b">
+      <default>true</default>
+      <summary>Master switch</summary>
+    </key>
+    <key name="fireworks-enabled" type="b">
+      <default>true</default>
+      <summary>Show fireworks in the night scene</summary>
+    </key>
+    <key name="snow-enabled" type="b">
+      <default>true</default>
+      <summary>Show falling snow on the desktop</summary>
+    </key>
+    <key name="message-enabled" type="b">
+      <default>true</default>
+      <summary>Show the midnight countdown and the greeting on the desktop</summary>
+    </key>
+  </schema>
+</schemalist>

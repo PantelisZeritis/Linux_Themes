@@ -1,0 +1,8 @@
+{
+  "uuid": "new-year@zeroze01",
+  "name": "New Year Theme",
+  "description": "New Year at the lake: a painted night with fireworks, a bonfire and a midnight countdown in place of the wallpaper, from 26 December to 31 January.",
+  "shell-version": ["51"],
+  "settings-schema": "org.gnome.shell.extensions.new-year-theme",
+  "version-name": "1.0"
+}
